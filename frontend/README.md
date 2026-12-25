@@ -1,32 +1,7 @@
-# React + TypeScript + Vite
+# Hand Games
+Light mode single-player RPS game built with React, TypeScript, Vite, and Tailwind CSS. Starts with Rock/Paper/Scissors. Settings lets you rename, add, remove, and reorder moves; odd counts of at least three are supported. Each move beats the previous half of the ordered cycle. The local game guide answers matchup and strategy questions. HMAC-SHA-256 commitment is published before a selection and revealed with its secret and nonce after a round. No registration or backend.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Run
+`cd frontend && npm install && npm run dev`
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Build with `npm run build` from `frontend`.
